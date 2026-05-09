@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantry Panic! 🍎</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🍳 Pantry Panic! 🥗</h1>
+            <div class="stats">
+                <div class="stat">⭐ Score: <span id="score">0</span></div>
+                <div class="stat">⏱️ Time: <span id="timer">60</span>s</div>
+                <div class="stat">❤️ Lives: <span id="lives">❤️❤️❤️</span></div>
+                <div class="stat"><span class="level-badge">Level <span id="level">1</span></span></div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <div id="instructions" class="instructions">
+            <h3>🎮 How to Play</h3>
+            <p>Drag food to the right shelf! Fruits to Fruits, Veggies to Veggies. 
+               <strong>Careful:</strong> 3 wrong moves or missed items and it's Game Over! ❌</p>
+        </div>
+
+        <div class="game-area" id="gameArea">
+            <div class="message" id="startMessage">Click "Start Game" to begin! 🎉</div>
+        </div>
+
+        <div class="shelves" id="shelves">
+            <div class="shelf" data-category="fruits">
+                <div class="shelf-icon">🍎</div>
+                <div class="shelf-label">Fruits</div>
+                <div class="shelf-items" id="fruits-items"></div>
+            </div>
+            <div class="shelf" data-category="veggies">
+                <div class="shelf-icon">🥦</div>
+                <div class="shelf-label">Veggies</div>
+                <div class="shelf-items" id="veggies-items"></div>
+            </div>
+            <div class="shelf" data-category="dairy">
+                <div class="shelf-icon">🧀</div>
+                <div class="shelf-label">Dairy</div>
+                <div class="shelf-items" id="dairy-items"></div>
+            </div>
+            <div class="shelf" data-category="snacks">
+                <div class="shelf-icon">🍪</div>
+                <div class="shelf-label">Snacks</div>
+                <div class="shelf-items" id="snacks-items"></div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn">🎮 Start Game</button>
+            <button class="secondary" id="resetBtn">🔄 Reset</button>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="bgMusic" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+    <audio id="buzzSound" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg"></audio>
+    <audio id="successSound" src="https://actions.google.com/sounds/v1/cartoon/pop.ogg"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
